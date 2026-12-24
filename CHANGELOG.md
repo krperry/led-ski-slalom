@@ -1,0 +1,22 @@
+# Changelog
+
+The version is in `main.py` and `pyproject.toml`, and a test checks that they
+match.
+
+## 1.0.0, 24 December 2026
+
+The first version. The automatic tests pass, but blind players have not tested
+it yet, and their reports are very welcome.
+
+- Slalom time trials, an endless downhill and custom runs
+- Courses that always have a clean way down
+- Trees, rough snow, and packed, icy or powder snow
+- A look at the whole course before the start
+- Five numbered courses for comparing times
+- A note of its own for each lane, and slides that say which way to turn
+- Speech through JAWS, NVDA, other screen readers or Windows
+- Stereo or mono, with a note of its own for each lane
+- Practice, sound lessons and a sound quiz
+- An opening announcement and the script that makes it
+- A Windows installer
+- Open source under the MIT License

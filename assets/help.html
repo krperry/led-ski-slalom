@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Ski Slalom help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Ski Slalom help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#keys">Keys</a></li>
+<li><a href="#rules">Rules</a></li>
+<li><a href="#kinds-of-runs">Kinds of runs</a></li>
+<li><a href="#looking-at-the-course-first">Looking at the course first</a></li>
+<li><a href="#racing-each-other">Racing each other</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Ski Slalom by ear</a></li>
+</ul>
+</nav>
+<p>A fast run down a slope with five lanes, in the style of the LED handhelds of the late 1970s. Turn through the gates, miss the trees, and reach the finish as fast as you can. You can play it entirely by ear. Sighted players get a slope made of lights. Both play the same game by the same rules.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-ski-slalom/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it.</p>
+<p>To run from the source code instead, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Practice, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the whole game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<ol><li>Press the Space bar to start. You glide down by yourself.</li>
+<li>Turn with Left and Right Arrow until you are in the lane of the next gate.</li>
+<li>Hold Up Arrow to go faster. Hold Down Arrow to brake.</li>
+<li>Miss the trees and the rough snow, and reach the finish.</li></ol>
+<h2 id="keys">Keys</h2>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Turn into the next lane. Hold to go on.</td></tr>
+<tr><th scope="row">Up Arrow</th><td>Tuck: go faster</td></tr>
+<tr><th scope="row">Down Arrow</th><td>Snowplow: brake</td></tr>
+<tr><th scope="row">Space bar</th><td>Start</td></tr>
+<tr><th scope="row">P</th><td>Before the start: look at the course</td></tr>
+<tr><th scope="row">G</th><td>The next gate and everything else in sight</td></tr>
+<tr><th scope="row">S</th><td>Score, time and gates</td></tr>
+<tr><th scope="row">L</th><td>Your lane</td></tr>
+<tr><th scope="row">V</th><td>Your speed</td></tr>
+<tr><th scope="row">K</th><td>Numbers of this run</td></tr>
+<tr><th scope="row">R</th><td>After the finish: ski the same course again</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game.</p>
+<h2 id="rules">Rules</h2>
+<ul><li>You see and hear 12 squares ahead. Lanes are numbered 1 to 5 from the left. You start in lane 3.</li>
+<li>With no keys you glide at an even speed. If you go faster and let go of Up Arrow, you slow down only little by little. The snowplow brakes hard, but never stops you.</li>
+<li>The faster you go, the longer it takes before you can turn again: 0.17 seconds at 10 miles an hour, and 0.37 at 50.</li>
+<li>You pass a gate if you are in its lane when you reach it. It is 10 points. A missed gate adds time.</li>
+<li>A tree makes you fall. You lie in the snow for 2 seconds while the clock goes on. Then you start slowly beside the tree, and it cannot hit you again.</li>
+<li>Rough snow is 3 squares long. It slows you to 14 miles an hour, and turning takes longer in it.</li>
+<li>Every course has a clean way through all its gates, at the course speed in the table and at every slower speed. If you go faster, you may have to brake.</li></ul>
+<table><thead><tr><th scope="col">Difficulty</th><th scope="col">Gliding</th><th scope="col">Top speed</th><th scope="col">Course speed</th><th scope="col">Between gates</th><th scope="col">A missed gate</th></tr></thead><tbody><tr><th scope="row">Easy</th><td>22</td><td>45</td><td>25</td><td>10 to 13 squares</td><td>2 seconds</td></tr>
+<tr><th scope="row">Standard</th><td>28</td><td>55</td><td>32</td><td>8 to 11 squares</td><td>3 seconds</td></tr>
+<tr><th scope="row">Challenging</th><td>34</td><td>65</td><td>40</td><td>7 to 10 squares</td><td>4 seconds</td></tr></tbody></table>
+<p>Harder courses also have more trees and rough snow. Speeds are in miles an hour, and 10 of them are one square in a second.</p>
+<h3 id="snow">Snow</h3>
+<ul><li><strong>Packed:</strong> as above.</li>
+<li><strong>Icy:</strong> you turn more slowly, brake about half as well, and are a little faster.</li>
+<li><strong>Powder:</strong> your top speed is lower and turning takes a little longer, but you brake better.</li></ul>
+<h2 id="kinds-of-runs">Kinds of runs</h2>
+<ul><li><strong>Slalom time trial:</strong> 25 gates, standard. The shortest time wins, with the seconds for missed gates added.</li>
+<li><strong>Easy time trial:</strong> the same, easy.</li>
+<li><strong>Endless downhill:</strong> there is no finish. You have 30 seconds, and each gate you pass gives you about 3 more, but less and less, down to 1.5. A missed gate gives nothing.</li>
+<li><strong>Custom run:</strong> choose the difficulty, number of gates, snow and course.</li>
+<li><strong>Practice:</strong> slow gates, gates only, trees and rough snow, and a whole course slowly. There is no clock.</li></ul>
+<h2 id="looking-at-the-course-first">Looking at the course first</h2>
+<p>Press P before a time trial starts. Up and Down Arrow go through every gate, tree and rough patch in order, with their lanes and places, and you hear the sound of each. There is no clock, and nothing is left out. Escape goes back to the start.</p>
+<p>An endless course cannot be looked at, because it has no end.</p>
+<h2 id="racing-each-other">Racing each other</h2>
+<p>In a custom run, Course offers numbers 1 to 5. The same number with the same difficulty, gates and snow is the same course on every computer, so you can compare times. You can also ski any course again from the game menu, or with R after the finish.</p>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Ski Slalom</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the arcade sounds and no speech.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono. Mono takes the pan away. The notes still tell the five lanes.</li>
+<li>Direction in the gate sound: on or off. When it is off, a gate tells only its lane, and you compare that note with your own.</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works, but is never needed. Leaving the window stops the game. When you go on, three ticks count you in.</p>
+<h2 id="by-ear">Playing LED Ski Slalom by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-ten-minutes">The first ten minutes</h3>
+<ol><li>In the main menu, open Practice, then Learn the sounds. Play the five lanes until you know their notes.</li>
+<li>Open Slow gates. Press Space. If a slide goes up after the bell, press Right Arrow. If it goes down, press Left Arrow. When you hear two bells, stay.</li>
+<li>Open Trees and rough snow. When something growls, turn into a silent lane.</li>
+<li>Open Everything, slowly.</li>
+<li>Start the Easy time trial. Do not touch Up Arrow the first time.</li></ol>
+<h3 id="one-note-for-each-lane">One note for each lane</h3>
+<p>Lane 1 on the left is the lowest note, and lane 5 on the right the highest. You play the note of your new lane when you turn. Gates, trees and rough snow play the note of their own lane. In stereo you hear them on that side as well. Lanes never move: lane 1 is always left, wherever you ski.</p>
+<h3 id="every-sound">Every sound</h3>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th><th scope="col">In mono</th></tr></thead><tbody><tr><th scope="row">Your new lane</th><td>A carving hiss with the note of the lane</td><td>The note tells the lane</td></tr>
+<tr><th scope="row">The next gate, to your right</th><td>A bell with the note of its lane, then a slide up</td><td>The note and the slide</td></tr>
+<tr><th scope="row">The next gate, to your left</th><td>A bell with the note of its lane, then a slide down</td><td>The note and the slide</td></tr>
+<tr><th scope="row">The next gate, in your lane</th><td>Two equal bells</td><td>The note tells the lane</td></tr>
+<tr><th scope="row">A tree</th><td>Three buzzing knocks with the note of its lane</td><td>The note tells the lane</td></tr>
+<tr><th scope="row">Rough snow</th><td>A crunch with the note of its lane</td><td>The note tells the lane</td></tr>
+<tr><th scope="row">A tree or rough snow in your own lane</th><td>The same sound with a growl under it</td><td>The same</td></tr>
+<tr><th scope="row">It is near</th><td>It repeats faster. A gate goes from about once a second to five times a second.</td><td>The same</td></tr>
+<tr><th scope="row">You will hit a tree within a second</th><td>Quick high beeps</td><td>The same</td></tr>
+<tr><th scope="row">You fall</th><td>A crash that tumbles down</td><td>The same</td></tr>
+<tr><th scope="row">You are up again</th><td>Two rising notes and a push, with the note of your lane</td><td>The same</td></tr>
+<tr><th scope="row">You are in rough snow</th><td>A rumble</td><td>The same</td></tr>
+<tr><th scope="row">The snow is smooth again</th><td>A short slide up</td><td>The same</td></tr>
+<tr><th scope="row">You passed a gate</th><td>Two quick rising bells</td><td>The same</td></tr>
+<tr><th scope="row">You missed a gate</th><td>Two low buzzes, then a slide: up if it was to your right, down if to your left</td><td>The same</td></tr>
+<tr><th scope="row">Your speed</th><td>Wind that gets higher every 5 miles an hour</td><td>The same</td></tr>
+<tr><th scope="row">No lane on that side</th><td>Two low thuds</td><td>The same</td></tr>
+<tr><th scope="row">The clock in the endless downhill</th><td>A thin bell at 10 seconds, and in the last 5</td><td>The same</td></tr>
+<tr><th scope="row">The finish</th><td>Rising bells</td><td>The same</td></tr></tbody></table>
+<p>You hear only the next gate, and only the nearest tree or rough patch in each lane. The picture also shows the gate after the next one, if it is already in sight. G tells you about that one too. The next gate always goes first when two sounds are due, and two never start at the same instant.</p>
+<h3 id="how-many-lanes-away">How many lanes away?</h3>
+<p>The slide says which way, and the note says how far. Compare it with the note of your own lane, or simply turn one lane at a time until you hear two bells. After every turn the gate sounds again almost at once.</p>
+<p>If you want to work it out from the notes alone, turn off Direction in the gate sound in Settings.</p>
+<h3 id="going-fast">Going fast</h3>
+<ul><li>When you hear two bells, tuck with Up Arrow.</li>
+<li>When you pass a gate, listen to the next one before you tuck again.</li>
+<li>If the slide does not stop after two turns and the bell is getting quick, brake.</li>
+<li>If something growls and the gate is to one side, turn that way. If the gate is straight ahead, go around the tree and come back.</li>
+<li>Look at the course with P, and remember where the trees are.</li></ul>
+<h3 id="exercises">Exercises</h3>
+<ol><li><strong>Name the lane.</strong> Use the Sound quiz until the five notes are easy.</li>
+<li><strong>Two bells.</strong> In Slow gates, pass ten in a row. K tells you your best row.</li>
+<li><strong>Glide.</strong> Finish the easy time trial without a miss and without Up Arrow.</li>
+<li><strong>Tuck.</strong> Ski the same course again with R, and beat that time.</li>
+<li><strong>Memory.</strong> Look at a course with 15 gates, and ski it as fast as you can.</li></ol>
+<h3 id="left-and-right-with-one-ear-or-one-speaker">Left and right with one ear or one speaker</h3>
+<p>Choose mono under Speakers in Settings. In this game there is nothing new to learn: each lane already has a note of its own, and slides tell left from right. Mono only takes the pan away. There are no ticks to count, which would be too slow on skis.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Nothing you must react to is ever told by speech alone. When you ask a question during play, the game's sounds get softer for a moment so you can hear the answer.</p>
+<p>Settings, then Announcements, has three choices:</p>
+<ul><li><strong>Full:</strong> every result.</li>
+<li><strong>Short:</strong> fewer words.</li>
+<li><strong>Off:</strong> only what you must act on.</li></ul>
+<p>Backspace says the last message again.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds match the game, and that a scripted player can play using only the sounds. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-ski-slalom/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>
