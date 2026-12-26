@@ -179,6 +179,18 @@ hour, and 10 of them are one square in a second.
 - **Practice:** slow gates, gates only, trees and rough snow, and a whole
   course slowly. There is no clock.
 
+## Options of the extended games
+
+The Custom run uses these. The other runs have settings of their own.
+
+- **Difficulty:** easy; standard; challenging. At first standard.
+- **Gates:** 15; 25; 40; until the time is up. At first 25.
+- **Snow:** packed; icy; powder. At first packed.
+- **Course:** a new one each time; number 1; number 2; number 3; number 4;
+  number 5. At first a new one each time.
+- **Practice:** Slow gates; Gates only; Trees and rough snow; Everything,
+  slowly; Practice guide.
+
 ## Looking at the course first
 
 Press P before a time trial starts. Up and Down Arrow go through every gate,
