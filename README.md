@@ -1,9 +1,14 @@
 # LED Ski Slalom
 
-A fast run down a slope with five lanes, in the style of the LED handhelds of
-the late 1970s. Turn through the gates, miss the trees, and reach the finish
-as fast as you can. You can play it entirely by ear. Sighted players get a
-slope made of lights. Both play the same game by the same rules.
+Mattel's Ski Slalom of 1980, made again for blind and sighted players. You can
+play it entirely by ear. Sighted players get a course made of lights. Both
+play the same game by the same rules.
+
+Ski four runs in 99 seconds or less, past the flags that come toward you. The
+faster the class, the faster they come.
+
+Play starts the original. Everything that is different from it is a choice in
+Options, such as newer kinds of game.
 
 ## Start
 
@@ -20,17 +25,79 @@ and use:
 It speaks through JAWS, NVDA or another running screen reader, and uses
 Windows speech if there is none.
 
-New to the game? Open Practice, then Learn the sounds.
+New to the game? Open Help, then Learn the sounds.
 [ACCESSIBILITY.md](ACCESSIBILITY.md) teaches the whole game by ear.
 
 ## How to play
+
+The course has 3 lanes and 7 rows. You start at the top and ski down by
+yourself. The flags start at the bottom and come up, one or two at a time.
+
+Press Space to start in the slalom class, the slowest. Down Arrow goes to a
+faster class, and Up Arrow to a slower one. There are 4, and the fastest is
+gold. The faster you ski, the faster the flags come.
+
+Left and Right Arrow change lanes. Each lane has its own note: low on the
+left, high on the right. You hear your new lane.
+
+Each flag that comes has the note of its lane, once for each row. It gets
+louder as it comes near. In your own lane it growls. Quick high beeps mean
+that it is right before you. Change lanes!
+
+If you hit a flag, it pushes you back toward the start, with a beep for each
+row. Change lanes quickly to get away from it.
+
+A soft falling note tells how far you have come. Three bells mean that a run
+is done. Then you start at the top again.
+
+To ask: S for the runs and the time, L for your lane, row and class, D for the
+flags, and G for everything.
+
+Under 30 seconds you win the gold medal, under 45 silver, and under 55 bronze.
+With 75 or more: stay off the slopes!
+
+| Key | What it does |
+|---|---|
+| Space bar | Start |
+| Left and Right Arrow | Change lanes |
+| Down Arrow | Faster |
+| Up Arrow | Slower |
+| S | The time and how far you are |
+| L | Your lane, row and speed |
+| D | The flags |
+| G | Everything about the game |
+| Backspace | The last message again |
+| F1 | What to do now. Press it again for the full help page. |
+| Escape | Stop the game and open the game menu |
+
+## Options
+
+- **Kind of game:** the original, or one of the newer kinds below
+- **Speed:** regular, half speed, 50 percent faster or super fast
+- **Flags at a time:** 2 or 1
+- **Runs:** 4, 2 or 8
+
+Only games with the original's own choices, which are named first, count for
+its high scores.
+
+The sounds and speech for blind players are on at first. Turn them off in
+Settings, under Sounds for blind players, and only the sounds of the handheld
+are left.
+
+[RESEARCH.md](RESEARCH.md) says how the original was studied and what is not
+known.
+
+## How to play the new kinds
+
+Choose one in Options, under Kind of game. Their practice is there too, under
+Practice for the new kinds of game.
 
 1. Press the Space bar to start. You glide down by yourself.
 2. Turn with Left and Right Arrow until you are in the lane of the next gate.
 3. Hold Up Arrow to go faster. Hold Down Arrow to brake.
 4. Miss the trees and the rough snow, and reach the finish.
 
-## Keys
+## Keys of the new kinds
 
 | Key | What it does |
 |---|---|
@@ -51,7 +118,7 @@ New to the game? Open Practice, then Learn the sounds.
 
 The question keys never change the game.
 
-## Rules
+## Rules of the new kinds
 
 - You see and hear 12 squares ahead. Lanes are numbered 1 to 5 from the left.
   You start in lane 3.
@@ -87,7 +154,7 @@ hour, and 10 of them are one square in a second.
 - **Powder:** your top speed is lower and turning takes a little longer, but
   you brake better.
 
-## Kinds of runs
+## The new kinds of runs
 
 - **Slalom time trial:** 25 gates, standard. The shortest time wins, with the
   seconds for missed gates added.
@@ -183,7 +250,10 @@ line](https://cli.github.com/).
 
 ## Files
 
-- `game.py`: the rules, with no sound, picture or keys
+- `classic.py`: the rules of the original, with no sound, picture or keys
+- `handheld.py`: the keys, words and sounds of the original
+- `original.py`: starts the original or a newer kind of game
+- `game.py`: the rules of the new kinds of game
 
 - `engine.py`: the steady clock under the rules
 - `main.py`: this game's keys, words and use of sounds
@@ -208,6 +278,5 @@ The installer also contains Python, pygame-ce (LGPL), numpy,
 accessible_output2 and other libraries under their own licenses. Their texts
 are in the `licenses` folder where the game is installed.
 
-This is a new game in the style of the late 1970s. It is not connected with
-Mattel or any other maker, and contains no part of their programs, manuals or
-artwork.
+This is a fan-made game. It is not connected with Mattel, and contains no part
+of its programs, manuals, recordings or artwork.

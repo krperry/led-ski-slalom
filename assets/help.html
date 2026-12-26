@@ -24,9 +24,11 @@ li { margin: .4rem 0; }
 <ul>
 <li><a href="#start">Start</a></li>
 <li><a href="#how-to-play">How to play</a></li>
-<li><a href="#keys">Keys</a></li>
-<li><a href="#rules">Rules</a></li>
-<li><a href="#kinds-of-runs">Kinds of runs</a></li>
+<li><a href="#options">Options</a></li>
+<li><a href="#how-to-play-the-new-kinds">How to play the new kinds</a></li>
+<li><a href="#keys-of-the-new-kinds">Keys of the new kinds</a></li>
+<li><a href="#rules-of-the-new-kinds">Rules of the new kinds</a></li>
+<li><a href="#the-new-kinds-of-runs">The new kinds of runs</a></li>
 <li><a href="#looking-at-the-course-first">Looking at the course first</a></li>
 <li><a href="#racing-each-other">Racing each other</a></li>
 <li><a href="#settings">Settings</a></li>
@@ -34,19 +36,50 @@ li { margin: .4rem 0; }
 <li><a href="#by-ear">Playing LED Ski Slalom by ear</a></li>
 </ul>
 </nav>
-<p>A fast run down a slope with five lanes, in the style of the LED handhelds of the late 1970s. Turn through the gates, miss the trees, and reach the finish as fast as you can. You can play it entirely by ear. Sighted players get a slope made of lights. Both play the same game by the same rules.</p>
+<p>Mattel's Ski Slalom of 1980, made again for blind and sighted players. You can play it entirely by ear. Sighted players get a course made of lights. Both play the same game by the same rules.</p>
+<p>Ski four runs in 99 seconds or less, past the flags that come toward you. The faster the class, the faster they come.</p>
+<p>Play starts the original. Everything that is different from it is a choice in Options, such as newer kinds of game.</p>
 <h2 id="start">Start</h2>
 <p>On Windows, download the installer from the <a href="https://github.com/krperry/led-ski-slalom/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it.</p>
 <p>To run from the source code instead, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
 <pre><code>uv run main.py</code></pre>
 <p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
-<p>New to the game? Open Practice, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the whole game by ear.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the whole game by ear.</p>
 <h2 id="how-to-play">How to play</h2>
+<p>The course has 3 lanes and 7 rows. You start at the top and ski down by yourself. The flags start at the bottom and come up, one or two at a time.</p>
+<p>Press Space to start in the slalom class, the slowest. Down Arrow goes to a faster class, and Up Arrow to a slower one. There are 4, and the fastest is gold. The faster you ski, the faster the flags come.</p>
+<p>Left and Right Arrow change lanes. Each lane has its own note: low on the left, high on the right. You hear your new lane.</p>
+<p>Each flag that comes has the note of its lane, once for each row. It gets louder as it comes near. In your own lane it growls. Quick high beeps mean that it is right before you. Change lanes!</p>
+<p>If you hit a flag, it pushes you back toward the start, with a beep for each row. Change lanes quickly to get away from it.</p>
+<p>A soft falling note tells how far you have come. Three bells mean that a run is done. Then you start at the top again.</p>
+<p>To ask: S for the runs and the time, L for your lane, row and class, D for the flags, and G for everything.</p>
+<p>Under 30 seconds you win the gold medal, under 45 silver, and under 55 bronze. With 75 or more: stay off the slopes!</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Space bar</th><td>Start</td></tr>
+<tr><th scope="row">Left and Right Arrow</th><td>Change lanes</td></tr>
+<tr><th scope="row">Down Arrow</th><td>Faster</td></tr>
+<tr><th scope="row">Up Arrow</th><td>Slower</td></tr>
+<tr><th scope="row">S</th><td>The time and how far you are</td></tr>
+<tr><th scope="row">L</th><td>Your lane, row and speed</td></tr>
+<tr><th scope="row">D</th><td>The flags</td></tr>
+<tr><th scope="row">G</th><td>Everything about the game</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<h2 id="options">Options</h2>
+<ul><li><strong>Kind of game:</strong> the original, or one of the newer kinds below</li>
+<li><strong>Speed:</strong> regular, half speed, 50 percent faster or super fast</li>
+<li><strong>Flags at a time:</strong> 2 or 1</li>
+<li><strong>Runs:</strong> 4, 2 or 8</li></ul>
+<p>Only games with the original's own choices, which are named first, count for its high scores.</p>
+<p>The sounds and speech for blind players are on at first. Turn them off in Settings, under Sounds for blind players, and only the sounds of the handheld are left.</p>
+<p>RESEARCH.md says how the original was studied and what is not known.</p>
+<h2 id="how-to-play-the-new-kinds">How to play the new kinds</h2>
+<p>Choose one in Options, under Kind of game. Their practice is there too, under Practice for the new kinds of game.</p>
 <ol><li>Press the Space bar to start. You glide down by yourself.</li>
 <li>Turn with Left and Right Arrow until you are in the lane of the next gate.</li>
 <li>Hold Up Arrow to go faster. Hold Down Arrow to brake.</li>
 <li>Miss the trees and the rough snow, and reach the finish.</li></ol>
-<h2 id="keys">Keys</h2>
+<h2 id="keys-of-the-new-kinds">Keys of the new kinds</h2>
 <table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Turn into the next lane. Hold to go on.</td></tr>
 <tr><th scope="row">Up Arrow</th><td>Tuck: go faster</td></tr>
 <tr><th scope="row">Down Arrow</th><td>Snowplow: brake</td></tr>
@@ -62,7 +95,7 @@ li { margin: .4rem 0; }
 <tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
 <tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
 <p>The question keys never change the game.</p>
-<h2 id="rules">Rules</h2>
+<h2 id="rules-of-the-new-kinds">Rules of the new kinds</h2>
 <ul><li>You see and hear 12 squares ahead. Lanes are numbered 1 to 5 from the left. You start in lane 3.</li>
 <li>With no keys you glide at an even speed. If you go faster and let go of Up Arrow, you slow down only little by little. The snowplow brakes hard, but never stops you.</li>
 <li>The faster you go, the longer it takes before you can turn again: 0.17 seconds at 10 miles an hour, and 0.37 at 50.</li>
@@ -78,7 +111,7 @@ li { margin: .4rem 0; }
 <ul><li><strong>Packed:</strong> as above.</li>
 <li><strong>Icy:</strong> you turn more slowly, brake about half as well, and are a little faster.</li>
 <li><strong>Powder:</strong> your top speed is lower and turning takes a little longer, but you brake better.</li></ul>
-<h2 id="kinds-of-runs">Kinds of runs</h2>
+<h2 id="the-new-kinds-of-runs">The new kinds of runs</h2>
 <ul><li><strong>Slalom time trial:</strong> 25 gates, standard. The shortest time wins, with the seconds for missed gates added.</li>
 <li><strong>Easy time trial:</strong> the same, easy.</li>
 <li><strong>Endless downhill:</strong> there is no finish. You have 30 seconds, and each gate you pass gives you about 3 more, but less and less, down to 1.5. A missed gate gives nothing.</li>
@@ -105,8 +138,16 @@ li { margin: .4rem 0; }
 <p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works, but is never needed. Leaving the window stops the game. When you go on, three ticks count you in.</p>
 <h2 id="by-ear">Playing LED Ski Slalom by ear</h2>
 <p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
-<h3 id="the-first-ten-minutes">The first ten minutes</h3>
-<ol><li>In the main menu, open Practice, then Learn the sounds. Play the five lanes until you know their notes.</li>
+<h3 id="the-original-game-by-ear">The original game by ear</h3>
+<ol><li>In Options, set Speed to half speed. Choose Play, and press the Space bar.</li>
+<li>Press Left and Right Arrow. Each lane has a note: low, middle and high.</li>
+<li>A flag has the note of its lane, once for each row, and gets louder. If it growls, it is in your lane. Change lanes.</li>
+<li>If you hear quick high beeps, it is right before you. Change at once.</li>
+<li>Stay in the slalom class at first. Then press Down Arrow for a faster one.</li>
+<li>If a flag pushes you back, change lanes to get away from it.</li></ol>
+<p>F1 tells you what to do at any time. The rest of this page is about the new kinds of game. Their practice is in Options, under Practice for the new kinds of game.</p>
+<h3 id="the-first-ten-minutes-with-the-new-kinds">The first ten minutes with the new kinds</h3>
+<ol><li>In Options, choose a new kind of game. In Help, open Learn the sounds. Play the five lanes until you know their notes.</li>
 <li>Open Slow gates. Press Space. If a slide goes up after the bell, press Right Arrow. If it goes down, press Left Arrow. When you hear two bells, stay.</li>
 <li>Open Trees and rough snow. When something growls, turn into a silent lane.</li>
 <li>Open Everything, slowly.</li>
@@ -164,7 +205,7 @@ li { margin: .4rem 0; }
 <li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
 <li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
 <h3 id="what-has-not-been-tested">What has not been tested</h3>
-<p>The automatic tests check that sounds match the game, and that a scripted player can play using only the sounds. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-ski-slalom/issues">the project's issues page</a>.</p>
+<p>The automatic tests check that sounds match the game, and that a scripted player can play using only the sounds. When this was written, no blind person had tested version 1.1.0. Nor had it been tried with each screen reader, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-ski-slalom/issues">the project's issues page</a>.</p>
 </main>
 </body>
 </html>

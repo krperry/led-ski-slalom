@@ -4,10 +4,24 @@ You need no sight, no stereo and no fast speech to play. The sounds and the
 picture show the same game at the same moment. Neither tells more than the
 other, and playing by ear is not an easier game.
 
-## The first ten minutes
+## The original game by ear
 
-1. In the main menu, open Practice, then Learn the sounds. Play the five lanes
-   until you know their notes.
+1. In Options, set Speed to half speed. Choose Play, and press the Space bar.
+2. Press Left and Right Arrow. Each lane has a note: low, middle and high.
+3. A flag has the note of its lane, once for each row, and gets louder. If it
+   growls, it is in your lane. Change lanes.
+4. If you hear quick high beeps, it is right before you. Change at once.
+5. Stay in the slalom class at first. Then press Down Arrow for a faster one.
+6. If a flag pushes you back, change lanes to get away from it.
+
+F1 tells you what to do at any time. The rest of this page is about the new
+kinds of game. Their practice is in Options, under Practice for the new kinds
+of game.
+
+## The first ten minutes with the new kinds
+
+1. In Options, choose a new kind of game. In Help, open Learn the sounds. Play
+   the five lanes until you know their notes.
 2. Open Slow gates. Press Space. If a slide goes up after the bell, press
    Right Arrow. If it goes down, press Left Arrow. When you hear two bells,
    stay.
@@ -115,7 +129,7 @@ Backspace says the last message again.
 
 The automatic tests check that sounds match the game, and that a scripted
 player can play using only the sounds. When this was written, no blind person
-had tested version 1.0.0. Nor had it been tried with each screen reader, or by
+had tested version 1.1.0. Nor had it been tried with each screen reader, or by
 a person judging whether the sounds are pleasant and easy to tell apart.
 Please report what you find at [the project's issues
 page](https://github.com/krperry/led-ski-slalom/issues).
