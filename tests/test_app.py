@@ -155,7 +155,7 @@ def test_a_numbered_course_is_the_same_for_everyone(tmp_path):
         app.welcoming = False
         app.chosen.update({"Course": "number 3", "Gates": "15",
                            "Snow": "icy"})
-        app.actions()["Start the custom run"]()
+        app.actions()["Custom run"]()
         assert app.game.rules == Rules("standard", 15, "icy")
         courses.append(app.game.course.everything())
     assert courses[0] == courses[1]
@@ -419,19 +419,19 @@ def test_the_time_is_up(app):
     assert app.page == "Main menu"
 
 
+ALL_GAMES = [*(name for names in main.App.GAMES.values()
+               for name in names), *main.App.PAGES[main.DRILLS]]
+
+
 def test_every_kind_of_run_starts_and_draws(app):
-    kinds = [*main.App.KINDS, *main.App.PAGES.get(main.DRILLS, [])]
-    for kind in kinds:
-        for line in ("Play" if kind in main.App.KINDS else kind,):
-            app.chosen[main.KIND] = (kind if line == "Play" else
-                                     main.ORIGINAL)
-            if line in app.actions():
-                app.leave_game()
-                app.actions()[line]()
-                assert app.page == "game", line
-                press(app, pygame.K_SPACE)
-                app.key(pygame.K_UP)
-                for _ in range(20):
-                    run_for(app, 0.6)
-                    app.draw()
-                app.key_up(pygame.K_UP)
+    for line in ALL_GAMES:
+        if line in app.actions():
+            app.leave_game()
+            app.actions()[line]()
+            assert app.page == "game", line
+            press(app, pygame.K_SPACE)
+            app.key(pygame.K_UP)
+            for _ in range(20):
+                run_for(app, 0.6)
+                app.draw()
+            app.key_up(pygame.K_UP)

@@ -36,8 +36,8 @@ HELP = [
     "for the flags, and G for everything.",
     "Under 30 seconds you win the gold medal, under 45 silver, and under 55 "
     "bronze. With 75 or more: stay off the slopes!",
-    "Options changes the speed, the number of flags and the runs. Kind of "
-    "game has the newer runs, with gates, trees and snow. "
+    "Options changes the speed, the number of flags and the runs. Game "
+    "type has the newer runs, with gates, trees and snow. "
     f"{INDICATORS}, in Settings, turns the added sounds and speech off.",
 ]
 LAPS = f"{LAP.capitalize()}s"

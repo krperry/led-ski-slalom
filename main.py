@@ -5,8 +5,10 @@ import handheld
 import shell
 from game import (FALLEN, GATE, LANES, LEVELS, LIVE, OVER, READY, ROUGH,
                   ROUGH_LONG, SNOWS, TREE, Game, Rules)
-from original import (DRILLS, KIND, MORE, ORIGINAL, SPEED_OPTION,
-                      OriginalFirst, lessons, newer, or_original)
+from gamemenu import (DRILLS, EXTENDED, HOW_EXTENDED, ORIGINAL,
+                      THE_ORIGINAL, choices)
+from original import (SPEED_OPTION, OriginalFirst, lessons, newer,
+                      or_original)
 from picture import Slope
 from shell import LEARN, ON_OFF, QUIZ, VOLUMES, Shell, plural
 
@@ -70,7 +72,7 @@ def time_words(seconds: float) -> str:
 
 class App(OriginalFirst, Shell):
     NAME = "LED Ski Slalom"
-    VERSION = "1.1.0"                    # keep the same as pyproject.toml
+    VERSION = "1.2.0"                    # keep the same as pyproject.toml
     CHANNELS = {
         "motor": "Wind volume",
         "steer": "Turning volume",
@@ -87,14 +89,16 @@ class App(OriginalFirst, Shell):
                     "Tree and rough snow volume", "Turning volume",
                     "Wind volume", "Clock volume", "Score volume")
     HANDHELD = handheld.Handheld
-    KINDS = {ORIGINAL: "",
-             "new, time trial": "Slalom time trial",
-             "new, easy": "Easy time trial",
-             "new, endless downhill": "Endless downhill",
-             "new, custom": "Start the custom run"}
+    GAMES = {
+        ORIGINAL: (THE_ORIGINAL,),
+        EXTENDED: ("Slalom time trial", "Easy time trial",
+                   "Endless downhill", "Custom run")}
+    GAME_OPTIONS = {
+        ORIGINAL: [*SPEED_OPTION, *handheld.OPTIONS],
+        EXTENDED: ["Difficulty", "Gates", "Snow", "Course", DRILLS]}
     AGAIN = ("Ski this course again", "Ski a new course",)
     OPTIONS = {
-        KIND: (tuple(KINDS), ORIGINAL), **SPEED_OPTION,
+        **choices(GAMES), **SPEED_OPTION,
         **handheld.OPTIONS,
         "Difficulty": (tuple(LEVELS), "standard"),
         "Gates": (("15", "25", "40", "until the time is up"), "25"),
@@ -109,22 +113,18 @@ class App(OriginalFirst, Shell):
         "Clock volume": (VOLUMES, "40"),
         "Score volume": (VOLUMES, "60")}
     PAGES = {
-        "Main menu": ["Play", "Options", "High scores", "Settings", "Help"],
-        "Options": [KIND, *SPEED_OPTION, *handheld.OPTIONS, MORE, DRILLS],
-        MORE: [
-            "Difficulty", "Gates", "Snow", "Course"],
         DRILLS: [
             "Slow gates", "Gates only", "Trees and rough snow",
             "Everything, slowly", "Practice guide"],
         "Settings": ["Direction in the gate sound"],
         "Help": [
-            LEARN, QUIZ, "How to play", "How to play the new kinds",
+            LEARN, QUIZ, "How to play", HOW_EXTENDED,
             "Full help page", "About"],
         "Game menu": ["Go on with the game", "Ski this course again",
                       "Ski a new course", "Settings", "Help",
                       "Leave the game"]}
     TEXTS = {
-        "How to play": handheld.HELP, "How to play the new kinds": HELP,
+        "How to play": handheld.HELP, HOW_EXTENDED: HELP,
         "Practice guide": GUIDE,
         "About": [f"{NAME}, version {VERSION}. It plays like Mattel "
                   "Electronics Ski Slalom of 1980, made again from its "
@@ -167,7 +167,7 @@ class App(OriginalFirst, Shell):
                 Rules("easy"), "Easy time trial, 25 gates. ", "easy"),
             "Endless downhill": lambda: self.start(
                 Rules(gates=0), "Endless downhill. ", "endless"),
-            "Start the custom run": custom,
+            "Custom run": custom,
             "Slow gates": practice("slow gates", "Slow gates. "),
             "Gates only": practice("gates", "Gates only. "),
             "Trees and rough snow": practice("hazards",

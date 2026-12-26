@@ -24,11 +24,12 @@ li { margin: .4rem 0; }
 <ul>
 <li><a href="#start">Start</a></li>
 <li><a href="#how-to-play">How to play</a></li>
-<li><a href="#options">Options</a></li>
-<li><a href="#how-to-play-the-new-kinds">How to play the new kinds</a></li>
-<li><a href="#keys-of-the-new-kinds">Keys of the new kinds</a></li>
-<li><a href="#rules-of-the-new-kinds">Rules of the new kinds</a></li>
-<li><a href="#the-new-kinds-of-runs">The new kinds of runs</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#options-of-the-original">Options of the original</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#keys-of-the-extended-games">Keys of the extended games</a></li>
+<li><a href="#rules-of-the-extended-games">Rules of the extended games</a></li>
+<li><a href="#the-extended-games">The extended games</a></li>
 <li><a href="#looking-at-the-course-first">Looking at the course first</a></li>
 <li><a href="#racing-each-other">Racing each other</a></li>
 <li><a href="#settings">Settings</a></li>
@@ -38,7 +39,7 @@ li { margin: .4rem 0; }
 </nav>
 <p>Mattel's Ski Slalom of 1980, made again for blind and sighted players. You can play it entirely by ear. Sighted players get a course made of lights. Both play the same game by the same rules.</p>
 <p>Ski four runs in 99 seconds or less, past the flags that come toward you. The faster the class, the faster they come.</p>
-<p>Play starts the original. Everything that is different from it is a choice in Options, such as newer kinds of game.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
 <h2 id="start">Start</h2>
 <p>On Windows, download the installer from the <a href="https://github.com/krperry/led-ski-slalom/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it.</p>
 <p>To run from the source code instead, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
@@ -65,21 +66,28 @@ li { margin: .4rem 0; }
 <tr><th scope="row">Backspace</th><td>The last message again</td></tr>
 <tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
 <tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
-<h2 id="options">Options</h2>
-<ul><li><strong>Kind of game:</strong> the original, or one of the newer kinds below</li>
-<li><strong>Speed:</strong> regular, half speed, 50 percent faster or super fast</li>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has these lines, in this order:</p>
+<ol><li><strong>Play</strong> starts the chosen game at once.</li>
+<li><strong>Game type</strong> is original or extended. Original is the game of the handheld. Extended has the newer games.</li>
+<li><strong>Extended game</strong> chooses one of the newer games. This line is there only when Game type is extended.</li>
+<li><strong>Options</strong> has the options of that type.</li>
+<li><strong>High scores</strong>, <strong>Settings</strong> and <strong>Help</strong> come last.</li></ol>
+<p>The game remembers what you chose, also the next time you start it.</p>
+<h2 id="options-of-the-original">Options of the original</h2>
+<ul><li><strong>Speed:</strong> regular, half speed, 50 percent faster or super fast</li>
 <li><strong>Flags at a time:</strong> 2 or 1</li>
 <li><strong>Runs:</strong> 4, 2 or 8</li></ul>
 <p>Only games with the original's own choices, which are named first, count for its high scores.</p>
 <p>The sounds and speech for blind players are on at first. Turn them off in Settings, under Sounds for blind players, and only the sounds of the handheld are left.</p>
 <p>RESEARCH.md says how the original was studied and what is not known.</p>
-<h2 id="how-to-play-the-new-kinds">How to play the new kinds</h2>
-<p>Choose one in Options, under Kind of game. Their practice is there too, under Practice for the new kinds of game.</p>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<p>Set Game type to extended, and choose one under Extended game. Their practice is in Options, under Practice.</p>
 <ol><li>Press the Space bar to start. You glide down by yourself.</li>
 <li>Turn with Left and Right Arrow until you are in the lane of the next gate.</li>
 <li>Hold Up Arrow to go faster. Hold Down Arrow to brake.</li>
 <li>Miss the trees and the rough snow, and reach the finish.</li></ol>
-<h2 id="keys-of-the-new-kinds">Keys of the new kinds</h2>
+<h2 id="keys-of-the-extended-games">Keys of the extended games</h2>
 <table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Turn into the next lane. Hold to go on.</td></tr>
 <tr><th scope="row">Up Arrow</th><td>Tuck: go faster</td></tr>
 <tr><th scope="row">Down Arrow</th><td>Snowplow: brake</td></tr>
@@ -95,7 +103,7 @@ li { margin: .4rem 0; }
 <tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
 <tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
 <p>The question keys never change the game.</p>
-<h2 id="rules-of-the-new-kinds">Rules of the new kinds</h2>
+<h2 id="rules-of-the-extended-games">Rules of the extended games</h2>
 <ul><li>You see and hear 12 squares ahead. Lanes are numbered 1 to 5 from the left. You start in lane 3.</li>
 <li>With no keys you glide at an even speed. If you go faster and let go of Up Arrow, you slow down only little by little. The snowplow brakes hard, but never stops you.</li>
 <li>The faster you go, the longer it takes before you can turn again: 0.17 seconds at 10 miles an hour, and 0.37 at 50.</li>
@@ -111,7 +119,7 @@ li { margin: .4rem 0; }
 <ul><li><strong>Packed:</strong> as above.</li>
 <li><strong>Icy:</strong> you turn more slowly, brake about half as well, and are a little faster.</li>
 <li><strong>Powder:</strong> your top speed is lower and turning takes a little longer, but you brake better.</li></ul>
-<h2 id="the-new-kinds-of-runs">The new kinds of runs</h2>
+<h2 id="the-extended-games">The extended games</h2>
 <ul><li><strong>Slalom time trial:</strong> 25 gates, standard. The shortest time wins, with the seconds for missed gates added.</li>
 <li><strong>Easy time trial:</strong> the same, easy.</li>
 <li><strong>Endless downhill:</strong> there is no finish. You have 30 seconds, and each gate you pass gives you about 3 more, but less and less, down to 1.5. A missed gate gives nothing.</li>
@@ -145,9 +153,9 @@ li { margin: .4rem 0; }
 <li>If you hear quick high beeps, it is right before you. Change at once.</li>
 <li>Stay in the slalom class at first. Then press Down Arrow for a faster one.</li>
 <li>If a flag pushes you back, change lanes to get away from it.</li></ol>
-<p>F1 tells you what to do at any time. The rest of this page is about the new kinds of game. Their practice is in Options, under Practice for the new kinds of game.</p>
-<h3 id="the-first-ten-minutes-with-the-new-kinds">The first ten minutes with the new kinds</h3>
-<ol><li>In Options, choose a new kind of game. In Help, open Learn the sounds. Play the five lanes until you know their notes.</li>
+<p>F1 tells you what to do at any time. The rest of this page is about the extended games. Their practice is in Options, under Practice, when Game type is extended.</p>
+<h3 id="the-first-ten-minutes-with-the-extended-games">The first ten minutes with the extended games</h3>
+<ol><li>In the main menu, set Game type to extended. In Help, open Learn the sounds. Play the five lanes until you know their notes.</li>
 <li>Open Slow gates. Press Space. If a slide goes up after the bell, press Right Arrow. If it goes down, press Left Arrow. When you hear two bells, stay.</li>
 <li>Open Trees and rough snow. When something growls, turn into a silent lane.</li>
 <li>Open Everything, slowly.</li>
