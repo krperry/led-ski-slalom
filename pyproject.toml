@@ -1,6 +1,6 @@
 [project]
 name = "led-ski-slalom"
-version = "1.4.0"
+version = "1.5.0"
 description = "Accessible downhill slalom game made of LED lights"
 license = "MIT"
 requires-python = ">=3.10"
