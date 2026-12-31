@@ -50,7 +50,7 @@ row. Change lanes quickly to get away from it.
 A soft falling note tells how far you have come. Three bells mean that a run
 is done. Then you start at the top again.
 
-To ask: S for the runs and the time, L for your lane, row and class, D for the
+To ask: S for the runs and the time, W for your lane, row and class, D for the
 flags, and G for everything.
 
 Under 30 seconds you win the gold medal, under 45 silver, and under 55 bronze.
@@ -63,10 +63,10 @@ With 75 or more: stay off the slopes!
 | Down Arrow | Faster |
 | Up Arrow | Slower |
 | S | The time and how far you are |
-| L | Your lane, row and speed |
+| W | Your lane, row and speed |
 | D | The flags |
 | G | Everything about the game |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 
@@ -121,11 +121,11 @@ is in Options, under Practice.
 | P | Before the start: look at the course |
 | G | The next gate and everything else in sight |
 | S | Score, time and gates |
-| L | Your lane |
+| W | Your lane |
 | V | Your speed |
 | K | Numbers of this run |
 | R | After the finish: ski the same course again |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 

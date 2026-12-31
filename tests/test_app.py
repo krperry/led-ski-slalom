@@ -89,6 +89,7 @@ def test_asking_never_changes_the_game(app):
     for key, words in (
             (pygame.K_s, "4 of 25 gates passed, 0 missed. 1 minute 4.2 "
                          "seconds, 3 of them added."),
+            (pygame.K_w, "Lane 3."),
             (pygame.K_l, "Lane 3."), (pygame.K_v, "20 miles an hour."),
             (pygame.K_g, "Lane 3. Tree in lane 2, 1 to your left, in 5 "
                          "squares. Gate in lane 5, 2 to your right, in 8 "
